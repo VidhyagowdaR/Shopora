@@ -1,0 +1,15 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #F26522;
+  --dark: #1a1a1a;
+  --blue: #1B3A6B;
+  --gray: #f5f5f5;
+  --border: #e0e0e0;
+  --text: #333;
+  --star: #f5a623;
+}
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: #fff;
+}

@@ -1,0 +1,138 @@
+.products-page {
+  padding: 32px 48px;
+}
+
+/* TOP BAR */
+.products-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.products-topbar h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+}
+
+.topbar-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  font-size: 14px;
+  width: 240px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: var(--orange);
+}
+
+.sort-select {
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.sort-select:focus {
+  border-color: var(--orange);
+}
+
+/* LAYOUT */
+.products-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+}
+
+/* SIDEBAR */
+.filter-sidebar {
+  border-right: 1px solid var(--border);
+  padding-right: 24px;
+}
+
+.filter-section {
+  margin-bottom: 28px;
+}
+
+.filter-section h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+.filter-item input[type=radio],
+.filter-item input[type=checkbox] {
+  accent-color: var(--orange);
+  width: 14px;
+  height: 14px;
+}
+
+.btn-clear-filter {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.btn-clear-filter:hover {
+  background: var(--orange);
+  color: #fff;
+}
+
+/* PRODUCTS CONTENT */
+.products-content {
+  flex: 1;
+}
+
+.results-count {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.no-products {
+  text-align: center;
+  padding: 60px 0;
+  color: #888;
+  font-size: 16px;
+  line-height: 2;
+}
